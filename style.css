@@ -1,0 +1,95 @@
+.BColor1 {
+	background-color: #0071eb;
+}
+
+.BColor2 {
+	background-color: #ffffff;
+}
+
+.BColor3 {
+	background-color: #054f21;
+}
+
+.BColor4 {
+	background-color: #c5ffc6;
+}
+
+.BColor5 {
+	background-color: #001536;
+}
+
+.BColor6 {
+	background-color: #f5f7fb;
+}
+
+.Color1 {
+	color: #0071eb;
+}
+
+.Color2 {
+	color: #ffffff;
+}
+
+.Color3 {
+	color: #054f21;
+}
+
+.Color4 {
+	color: #c5ffc6;
+}
+
+.Color5 {
+	color: #001536;
+}
+
+.Color6 {
+	color: #f5f7fb;
+}
+
+.Color7 {
+	color: #576680;
+}
+
+.BordColor1 {
+	border: solid 3px #0071eb;
+}
+
+.BordColor2 {
+	border: solid 3px #ffffff;
+}
+
+.BordColor3 {
+	border: solid 3px #054f21;
+}
+
+.BordColor4 {
+	border: solid 3px #c5ffc6;
+}
+
+.BordColor5 {
+	border: solid 3px #001536;
+}
+
+.BordColor6 {
+	border: solid 3px #f5f7fb;
+}
+
+h1 {
+	font-size: 54px;
+}
+
+h2 {
+	font-size: 38px;
+}
+
+h3 {
+	font-size: 26px;
+}
+
+h6 {
+	font-size: 14px;
+}
+
+body {
+	font-size: 16px;
+}
